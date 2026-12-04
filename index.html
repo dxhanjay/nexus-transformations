@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nexus Transformations — Websites for Every Business | Demo First</title>
+<title>Nexus Transformations — Websites That Grow Businesses</title>
 <!-- Google Analytics (GA4) — Nexus Transformations, G-LG5MTQZV4G -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LG5MTQZV4G"></script>
 <script>
@@ -12,7 +12,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LG5MTQZV4G');
 </script>
-<meta name="description" content="Nexus Transformations is a digital agency building websites for businesses all over India — homestays, restaurants, cafes, salons, gyms, clinics, coaching and more. See a free demo of your own website before you pay anything.">
+<meta name="description" content="Websites for businesses all over India — homestays, cafes, restaurants, salons, gyms, clinics & more. See a free demo of your own website before you pay anything.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f7efdf'/%3E%3Crect x='8' y='10' width='48' height='44' rx='8' fill='none' stroke='%23101010' stroke-width='3.2'/%3E%3Cpath d='M8 20.5h48' stroke='%23101010' stroke-width='2.6'/%3E%3Ccircle cx='14.5' cy='15.2' r='1.8' fill='%23101010'/%3E%3Ccircle cx='20.2' cy='15.2' r='1.8' fill='%23101010'/%3E%3Ccircle cx='25.9' cy='15.2' r='1.8' fill='%23101010'/%3E%3Cpath d='M23 27.5V46' stroke='%23101010' stroke-width='3.4' stroke-linecap='round'/%3E%3Cpath d='M41 34.5V46' stroke='%23101010' stroke-width='3.4' stroke-linecap='round'/%3E%3Cpath d='M23 46L38.8 29.4' stroke='%23d5360c' stroke-width='3.4' stroke-linecap='round'/%3E%3Cpath d='M44 24l-2.1 8.4-1.7-4.5-4.5-1.5z' fill='%23d5360c'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://nexus-transformations.vercel.app/">
 <meta property="og:type" content="website">
@@ -779,6 +779,43 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
   </div>
 </footer>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://nexus-transformations.vercel.app/#agency",
+      "name": "Nexus Transformations",
+      "url": "https://nexus-transformations.vercel.app/",
+      "email": "dhananjoy377@gmail.com",
+      "description": "Digital agency building websites for businesses all over India. Free demo of your own website before you pay anything.",
+      "priceRange": "₹1,999 - ₹8,000",
+      "areaServed": { "@type": "Country", "name": "India" },
+      "founder": [
+        { "@type": "Person", "name": "Dhananjoy Mahato" },
+        { "@type": "Person", "name": "Rohit Kumar" }
+      ],
+      "sameAs": ["https://www.instagram.com/nexustransformations"],
+      "makesOffer": [
+        { "@type": "Offer", "name": "Premium Business Website", "price": "8000", "priceCurrency": "INR" },
+        { "@type": "Offer", "name": "One-Page Starter Website", "price": "1999", "priceCurrency": "INR" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do I really pay nothing for the demo?", "acceptedAnswer": { "@type": "Answer", "text": "Correct. We build a demo of your website first, completely free. You pay only if you love it and choose a package to make it your real website." } },
+        { "@type": "Question", "name": "How much does a website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Two fixed packages: Starter at ₹1,999 (one-page website, no domain) and Premium at ₹8,000 (multi-page website with your own domain included). Custom projects like online stores are quoted separately, in writing, before any work begins." } },
+        { "@type": "Question", "name": "How long does it take?", "acceptedAnswer": { "@type": "Answer", "text": "Your free demo comes first and comes quickly. Once you approve it and share your photos and prices, we build the full website and keep you updated at every step." } },
+        { "@type": "Question", "name": "Will customers contact me directly?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your website's call and WhatsApp buttons go straight to your own number — enquiries and bookings come to you directly, with no platform commission in between." } },
+        { "@type": "Question", "name": "Will it work on phones?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Most of your customers will find you on a phone, so every Nexus website is designed mobile-first and tested on real phones before launch." } },
+        { "@type": "Question", "name": "What if I need changes later?", "acceptedAnswer": { "@type": "Answer", "text": "Just message us. Price updates, new photos, seasonal offers — we help you keep your website current after launch too." } }
+      ]
+    }
+  ]
+}
+</script>
 <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
 <script>
 (function(){
@@ -859,7 +896,7 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
   var bandDivs=bandEls.map(function(el){ var d=document.createElement('div'); d.className='band'; bandfx.appendChild(d); return d; });
   function updateBands(){
     bandEls.forEach(function(el,i){
-      var r=el.getBoundingClientRect();
+      var r=rectOf(el);
       bandDivs[i].style.transform='translateY('+r.top+'px)';
       bandDivs[i].style.height=r.height+'px';
     });
@@ -876,7 +913,7 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
   ];
   var pinFloat=0, pinShown=-1;
   function updatePin(){
-    var vh=window.innerHeight, r=pinWrap.getBoundingClientRect();
+    var vh=window.innerHeight, r=rectOf(pinWrap);
     var p=Math.min(1, Math.max(0, -r.top/(r.height-vh)));
     pinFloat=p*3.999;
     pinBar.style.width=(p*100)+'%';
@@ -885,12 +922,12 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
   }
 
   /* ---------- process stepper ---------- */
-  var processSec=document.getElementById('process');
+  var stepperEl=document.getElementById('stepper');
   var stepEls=[].slice.call(document.querySelectorAll('.step'));
   var processFloat=0, stepShown=-1;
   function updateProcess(){
-    var vh=window.innerHeight, r=processSec.getBoundingClientRect();
-    var p=Math.min(1, Math.max(0, (vh*0.62 - r.top)/Math.max(1, r.height)));
+    var vh=window.innerHeight, r=rectOf(stepperEl);
+    var p=Math.min(1, Math.max(0, (vh*0.55 - r.top)/Math.max(1, r.height)));
     processFloat=p*4;
     var idx=Math.min(4, Math.round(processFloat));
     if(idx!==stepShown){
@@ -1033,8 +1070,16 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
   var lastY=window.scrollY, velScatter=0, startTime=performance.now();
   var frameAvg=16, slowFrames=0;
 
+  /* one layout read per element per frame — never per particle */
+  var rectCache=new Map();
+  function rectOf(el){
+    var r=rectCache.get(el);
+    if(!r){ r=el.getBoundingClientRect(); rectCache.set(el, r); }
+    return r;
+  }
   function glyphTarget(scene, glyph, i, out){
-    var r=scene.el.getBoundingClientRect();
+    var r=rectOf(scene.el);
+    if(!glyph.pts.length){ out.x=r.left+r.width/2; out.y=r.top+r.height/2; return; }
     var bw=Math.min(r.width, r.height*glyph.aspect), bh=bw/glyph.aspect;
     if(bh>r.height){ bh=r.height; bw=bh*glyph.aspect; }
     var cx=r.left+r.width/2, cy=r.top+r.height/2;
@@ -1043,6 +1088,7 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
     out.y=cy + (p[1]-0.5)*bh;
   }
   function sceneGlyph(scene){
+    if(scene.cloud) return {cloud:true, scatter:0};
     if(!scene.sub) return {g:scene.glyphs[0], scatter:0};
     var f=Math.min(scene.glyphs.length-1.001, Math.max(0, scene.sub()));
     var i0=Math.floor(f), fr=f-i0;
@@ -1053,6 +1099,7 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
   var TA={x:0,y:0}, TB={x:0,y:0};
   function frame(now){
     var dt=now-(frame._last||now); frame._last=now;
+    rectCache.clear();
     frameAvg=frameAvg*0.95+Math.min(60,dt)*0.05;
     if(frameAvg>27 && activeN>1000){ if(++slowFrames>50){ activeN=Math.max(1000, activeN-400); slowFrames=0; } } else slowFrames=0;
 
@@ -1064,7 +1111,7 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
 
     /* pick bracketing scenes */
     var mid=VH/2, A=null, B=null, t=0, i, cy;
-    var centers=scenes.map(function(s){ var r=s.el.getBoundingClientRect(); return r.top+r.height/2; });
+    var centers=scenes.map(function(s){ var r=rectOf(s.el); return r.top+r.height/2; });
     if(mid<=centers[0]){ A=scenes[0]; }
     else if(mid>=centers[centers.length-1]){ A=scenes[scenes.length-1]; }
     else{
@@ -1143,7 +1190,8 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
     buildGlyphs(); buildScenes(); buildParticles();
     function loop(now){
       if(lenis) lenis.raf(now);
-      frame(now||performance.now());
+      try{ frame(now||performance.now()); }
+      catch(err){ if(!loop._warned){ loop._warned=1; if(window.console) console.warn('swarm frame skipped:', err); } }
       requestAnimationFrame(loop);
     }
     requestAnimationFrame(loop);
@@ -1157,7 +1205,12 @@ footer .mark svg path[fill]{fill:#d5360c;stroke:none}
   var rsz;
   addEventListener('resize', function(){
     clearTimeout(rsz);
-    rsz=setTimeout(function(){ sizeCanvas(); buildParticles(); updateBands(); }, 180);
+    rsz=setTimeout(function(){
+      var oldVW=VW;
+      sizeCanvas();
+      /* height-only changes (e.g. the mobile URL bar) must not reset the swarm */
+      if(VW!==oldVW) buildParticles(); else buildCloud();
+    }, 180);
   });
 })();
 </script>

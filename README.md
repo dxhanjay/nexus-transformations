@@ -16,4 +16,4 @@ We build websites for every business type, all over India — homestays, restaur
 - Prem Restaurant, Mussoorie — https://prem-restaurant-demo.netlify.app/
 
 ## Tech
-Single self-contained `index.html` (HTML/CSS/JS with Lenis + GSAP via CDN). Deployed on Vercel.
+Single self-contained `index.html` — vanilla HTML/CSS/JS with a hand-built Canvas particle engine and Lenis smooth scroll (no framework, no build step). Case studies live as static pages under `work/`. The Om Homestay and Prem Restaurant demo transformations use GSAP + Three.js. Deployed on Vercel.

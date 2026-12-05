@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Om Homestay — Case File 01 · Nexus Transformations</title>
+<meta name="description" content="Case file: the Om Homestay demo website, transformed by Nexus Transformations into a cinematic Web3D experience. A showcase demo transformation — Jibhi, Himachal Pradesh.">
+<link rel="canonical" href="https://nexus-transformations.vercel.app/work/om-homestay.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Om Homestay — Case File 01 · Nexus Transformations">
+<meta property="og:description" content="A Nexus demo transformation: the Om Homestay demo rebuilt as a Web3D experience. Same words, same WhatsApp enquiry — a quarter of the weight.">
+<meta property="og:url" content="https://nexus-transformations.vercel.app/work/om-homestay.html">
+<meta property="og:image" content="https://nexus-transformations.vercel.app/og-image.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23d5360c'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,700;0,900;1,500;1,600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#0d0c0a; --bg2:#171410; --ink:#f3eee1; --ink2:#cfc8b4; --grey:#a39c8b;
+  --orange:#d5360c; --orange-d:#a82a09; --line:rgba(243,238,225,.16);
+  --mono:'JetBrains Mono',ui-monospace,monospace; --disp:'Anton',Impact,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
+::selection{background:#d5360c;color:#fff}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px;position:relative}
+.serif{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em}
+.mono{font-family:var(--mono)}
+/* ---------- entrance ---------- */
+.js [data-enter],.js [data-reveal]{opacity:0;filter:blur(16px);transform:translateX(-22px);transition:opacity .7s ease,filter .7s ease,transform .7s ease}
+.js [data-enter].in,.js [data-reveal].in{opacity:1;filter:blur(0);transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js [data-enter],.js [data-reveal]{opacity:1;filter:none;transform:none;transition:none}
+  *{transition:none!important}
+}
+/* ---------- top bar ---------- */
+.topbar{border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.wordmark{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-size:20px;letter-spacing:.14em;text-transform:uppercase}
+.wordmark .sq{width:13px;height:13px;background:var(--orange);flex:none}
+.wordmark small{font-family:var(--mono);font-weight:400;font-size:10.5px;letter-spacing:.22em;color:var(--grey)}
+.allwork{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--grey);transition:color .25s;white-space:nowrap}
+.allwork:hover{color:var(--orange)}
+/* ---------- page head ---------- */
+.pagehead{padding:64px 0 8px}
+.chip{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--orange);border:1px solid rgba(213,54,12,.55);border-radius:999px;padding:7px 14px;text-transform:uppercase}
+h1{font-family:var(--disp);font-weight:400;font-size:clamp(54px,10.5vw,124px);line-height:.98;letter-spacing:.045em;text-transform:uppercase;margin:26px 0 18px}
+.disciplines{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--orange);text-transform:uppercase;line-height:1.9}
+.intro{font-size:19px;line-height:1.65;color:var(--ink2);max-width:760px;margin-top:26px}
+.intro strong{color:var(--ink)}
+/* ---------- honest note ---------- */
+.note{border:1px solid var(--line);border-left:3px solid var(--orange);background:var(--bg2);padding:22px 24px;margin:38px 0 6px;max-width:860px}
+.note .nlabel{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--orange);text-transform:uppercase;margin-bottom:10px}
+.note p{font-size:15.5px;line-height:1.65;color:var(--ink2)}
+.note p strong{color:var(--ink)}
+/* ---------- meta grid ---------- */
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin:44px 0 10px}
+.meta .cell{border-top:1px solid var(--line);padding:16px 0 18px}
+.meta .k{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--grey);text-transform:uppercase;margin-bottom:6px}
+.meta .v{font-size:17px;font-weight:600}
+/* ---------- sections ---------- */
+section{padding:58px 0 6px}
+.slabel{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--orange);text-transform:uppercase;margin-bottom:30px}
+/* ---------- frames ---------- */
+figure.frame{border:1px solid var(--line);background:var(--bg2);padding:10px;position:relative}
+figure.frame img{width:100%;height:auto}
+figure.frame .cnr{position:absolute;width:18px;height:18px;border:0 solid var(--orange);pointer-events:none}
+figure.frame .cnr.tl{top:-2px;left:-2px;border-top-width:2px;border-left-width:2px}
+figure.frame .cnr.br{bottom:-2px;right:-2px;border-bottom-width:2px;border-right-width:2px}
+.figcap{display:flex;justify-content:space-between;gap:14px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--grey);text-transform:uppercase;padding:12px 2px 0}
+figure.mobile{max-width:420px}
+/* ---------- briefing ---------- */
+.brief{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.brief .col{border-top:1px solid var(--line);padding-top:20px}
+.brief h3{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--ink);text-transform:uppercase;margin-bottom:14px}
+.brief p{font-size:16.5px;line-height:1.7;color:var(--ink2)}
+.brief p+p{margin-top:14px}
+/* ---------- highlights ---------- */
+.spec{border-top:1px solid var(--line)}
+.spec li{list-style:none;display:flex;gap:18px;align-items:baseline;border-bottom:1px solid var(--line);padding:15px 0;font-family:var(--mono);font-size:13.5px;letter-spacing:.04em;line-height:1.6}
+.spec .idx{color:var(--orange);flex:none;font-size:11.5px;letter-spacing:.14em}
+/* ---------- debrief / cta ---------- */
+.debrief p{font-size:18px;line-height:1.7;color:var(--ink2);max-width:800px}
+.debrief p strong{color:var(--ink)}
+.cta-row{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15.5px;border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.35)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:var(--orange-d)}
+.btn-outline{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-outline:hover{border-color:var(--ink)}
+/* ---------- next project ---------- */
+.next{display:block;border-top:1px solid var(--line);margin-top:70px;padding:52px 0 8px}
+.next .nlabel{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--grey);text-transform:uppercase}
+.next .ntitle{font-family:var(--disp);font-size:clamp(40px,7.5vw,84px);line-height:1.02;letter-spacing:.03em;text-transform:uppercase;margin-top:14px;transition:color .3s,transform .3s}
+.next:hover .ntitle{color:var(--orange);transform:translateX(10px)}
+.next .nsub{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--grey);text-transform:uppercase;margin-top:12px}
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 38px}
+.foot-in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--grey);text-transform:uppercase}
+.foot-in a{transition:color .25s}
+.foot-in a:hover{color:var(--orange)}
+/* ---------- responsive ---------- */
+@media(max-width:760px){
+  .brief{grid-template-columns:1fr;gap:28px}
+  .pagehead{padding:44px 0 4px}
+  section{padding:44px 0 4px}
+}
+@media(max-width:640px){
+  .meta{grid-template-columns:1fr}
+  .wordmark small{display:none}
+  .intro{font-size:17.5px}
+  .spec li{flex-direction:column;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="wordmark" href="../index.html" aria-label="Nexus Transformations — home"><span class="sq"></span>Nexus<small>Transformations</small></a>
+    <a class="allwork" href="../index.html#work">&larr; All Work</a>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="pagehead">
+    <span class="chip" data-enter>Case File 01 — Demo Transformation</span>
+    <h1 data-enter>Om Homestay</h1>
+    <p class="disciplines" data-enter>Website Transformation &middot; Web3D Experience &middot; Hospitality — Jibhi, Himachal Pradesh</p>
+    <p class="intro" data-enter>Om Homestay is a small homestay in <strong>Jibhi, Himachal Pradesh</strong>. Nexus first built a demo website for the stay in November 2026. This case file documents its transformation: the same demo, rebuilt as a cinematic Web3D experience — new depth, new motion, and a far lighter file — with <strong>every word of the original copy and its WhatsApp enquiry form preserved exactly</strong>.</p>
+
+    <div class="note" data-reveal>
+      <div class="nlabel">// An honest note</div>
+      <p>This is a <strong>demo transformation</strong> — a showcase website designed and built by Nexus Transformations to demonstrate the experience we create. <strong>Om Homestay has not commissioned a full website from us.</strong> The photography is scenic stock imagery standing in for the property; a final client website would use the stay&rsquo;s own photographs, rooms and tariff.</p>
+    </div>
+
+    <div class="meta" data-reveal>
+      <div class="cell"><div class="k">Type</div><div class="v">Web3D demo transformation</div></div>
+      <div class="cell"><div class="k">Year</div><div class="v">2026</div></div>
+      <div class="cell"><div class="k">Role</div><div class="v">Design &amp; build — Nexus Transformations</div></div>
+      <div class="cell"><div class="k">Stack</div><div class="v">HTML &middot; GSAP &middot; Three.js &middot; Lenis</div></div>
+    </div>
+  </div>
+
+  <figure class="frame" data-reveal>
+    <span class="cnr tl"></span><span class="cnr br"></span>
+    <img src="img/om-desktop-hero.png" width="1440" height="900" alt="Screenshot of the Om Homestay demo website transformation — desktop hero" fetchpriority="high">
+    <figcaption class="figcap"><span>Screenshot — Desktop &middot; Hero</span><span>1440 &times; 900</span></figcaption>
+  </figure>
+
+  <section>
+    <div class="slabel">// Briefing</div>
+    <div class="brief">
+      <div class="col" data-reveal>
+        <h3>The Brief</h3>
+        <p>The original Om Homestay demo was a single self-contained HTML file of <strong>16.4 MB</strong> — every photograph embedded inside the page itself. It worked, but it was heavy, flat and entirely two-dimensional.</p>
+        <p>The brief was to transform it into a premium, cinematic Web3D experience worthy of the valley it sits in — <strong>without inventing anything</strong>: no prices, no ratings, no reviews, and no facts about the property that we do not have. The stay&rsquo;s name, its Jibhi location, its three rooms and its WhatsApp enquiry route were the verified material. Everything else had to be presentation.</p>
+      </div>
+      <div class="col" data-reveal>
+        <h3>The Approach</h3>
+        <p>We restructured the monolith into a proper multi-file site — <strong>4.5 MB in total</strong>, with responsive, lazy-loaded imagery. Over the existing valley photography we built a <strong>Three.js layered-depth hero</strong>: photographic planes drifting at different depths as the visitor scrolls down into the valley.</p>
+        <p>The introduction became a word-by-word scroll-fill statement; the rooms and gallery moved into case-file frames; and the whole page runs on one GSAP scroll system with Lenis smoothing — with static fallbacks for reduced-motion and low-power devices. The enquiry form still opens WhatsApp with the same pre-written message, unchanged.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="slabel">// The Transformation — Highlights</div>
+    <ul class="spec" data-reveal>
+      <li><span class="idx">01 / Weight</span><span>16.4 MB single file &rarr; 4.5 MB multi-file site</span></li>
+      <li><span class="idx">02 / Web3D</span><span>Three.js layered-depth hero built from valley photography</span></li>
+      <li><span class="idx">03 / Type</span><span>Word-by-word scroll-fill introduction</span></li>
+      <li><span class="idx">04 / Frames</span><span>Rooms and gallery presented as case files</span></li>
+      <li><span class="idx">05 / Motion</span><span>One GSAP ScrollTrigger + Lenis system throughout</span></li>
+      <li><span class="idx">06 / Enquiry</span><span>WhatsApp form preserved exactly as the original demo</span></li>
+      <li><span class="idx">07 / Access</span><span>Reduced-motion fallbacks and capped mobile budgets</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="slabel">// Evidence — Rooms</div>
+    <figure class="frame" data-reveal>
+      <span class="cnr tl"></span><span class="cnr br"></span>
+      <img src="img/om-desktop-rooms.png" width="1440" height="900" loading="lazy" alt="Screenshot of the Om Homestay demo website transformation — desktop rooms section">
+      <figcaption class="figcap"><span>Screenshot — Desktop &middot; Rooms</span><span>1440 &times; 900</span></figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <div class="slabel">// Evidence — Mobile</div>
+    <figure class="frame mobile" data-reveal>
+      <span class="cnr tl"></span><span class="cnr br"></span>
+      <img src="img/om-mobile-hero.png" width="390" height="844" loading="lazy" alt="Screenshot of the Om Homestay demo website transformation — mobile hero">
+      <figcaption class="figcap"><span>Screenshot — Mobile &middot; Hero</span><span>390 &times; 844</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="debrief">
+    <div class="slabel">// Debrief</div>
+    <p data-reveal>The transformation shows what presentation alone can do: the same words, the same photographs and the same enquiry route — but a page that now feels like the place it describes, at a quarter of the weight. <strong>What it is not is a finished client website.</strong> That version begins only if Om Homestay commissions it — with their own photographs, their room details and their tariff replacing the stand-ins used here. Until then, this remains what it is labelled: our demo, transformed.</p>
+    <div class="cta-row" data-reveal>
+      <a class="btn btn-orange" href="https://om-homestay-demo.netlify.app/" target="_blank" rel="noopener">View the live demo &#8599;</a>
+      <a class="btn btn-outline" href="../index.html#work">More case files</a>
+    </div>
+  </section>
+
+  <a class="next" href="prem-restaurant.html">
+    <div class="nlabel">// Next Project</div>
+    <div class="ntitle">Prem Restaurant &rarr;</div>
+    <div class="nsub">Case File 02 — Mall Road, Mussoorie</div>
+  </a>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>&copy; 2026 Nexus Transformations</span>
+    <a href="../index.html">Back to home &uarr;</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var head=document.querySelectorAll('[data-enter]');
+  head.forEach(function(el,i){el.style.transitionDelay=(i*110)+'ms';});
+  function showHead(){head.forEach(function(el){el.classList.add('in');});}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){requestAnimationFrame(showHead);});}
+  else{requestAnimationFrame(showHead);}
+  var items=document.querySelectorAll('[data-reveal]');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:0.12});
+    items.forEach(function(el){io.observe(el);});
+  }else{
+    items.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>

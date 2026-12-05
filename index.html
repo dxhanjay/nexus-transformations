@@ -145,11 +145,11 @@ h2 .o,h1 .o{color:var(--orange)}
 .hero-wrap{height:200vh;position:relative}
 .hero-stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
 .hero-stage>section{width:100%;padding:0}
-.hud{position:absolute;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);z-index:6;pointer-events:none}
-.hud-tl{top:96px;left:22px}
-.hud-tr{top:96px;right:22px;text-align:right}
-.hud-bl{bottom:26px;left:22px;font-size:14px;color:var(--ink)}
-.hud-br{bottom:26px;right:22px;text-align:right;color:var(--acc)}
+.hud{position:absolute;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);z-index:6;pointer-events:none;white-space:nowrap}
+.hud-tl{top:96px;left:30px}
+.hud-tr{top:96px;right:30px;text-align:right}
+.hud-bl{bottom:26px;left:30px;font-size:14px;color:var(--ink)}
+.hud-br{bottom:26px;right:30px;text-align:right;color:var(--acc)}
 @media(max-width:600px){.hud{font-size:9px;letter-spacing:.14em}.hud-tl{top:88px;left:16px}.hud-tr{top:88px;right:16px}.hud-bl{bottom:20px;left:16px;font-size:12px}.hud-br{bottom:20px;right:16px}}
 .hero-gz{height:40vh;min-height:250px}
 .hero-split{display:grid;gap:34px;padding:26px 0 8px}
@@ -157,6 +157,10 @@ h2 .o,h1 .o{color:var(--orange)}
 @media(max-width:600px){.hud-tl,.hud-tr{display:none}.hero-gz{height:15vh;min-height:122px}.hero-split .sec-sub{font-size:15.5px;line-height:1.5}.chip{padding:7px 13px;font-size:12.5px}.chips{gap:7px}}
 /* mobile hero: start the stage content below the fixed header pill (bottom ≈61px) + clear air, instead of centring into it; trims reclaim the space so the chips still fit the first screen */
 @media(max-width:919px){.hero-stage{align-items:flex-start}.hero-stage>section{padding-top:78px}.hero-stage .hairline{margin-bottom:18px!important}.hero-split{gap:10px;padding-top:0}.hero-cta{margin-top:14px}.chips{margin-top:12px}.reassure{margin-top:8px}}
+/* desktop hero: reserve a fixed 96px clearance zone at the top of the stage (fixed header bottom ≈61px) and centre the content in the space below it, so the glyph zone can never ride up under the header/nav pill at any viewport height; short-height tiers trim the glyph zone and hero gaps so the full hero still fits inside the stage */
+@media(min-width:920px){.hero-stage{padding-top:96px}}
+@media(min-width:920px) and (max-height:896px){.hero-gz{height:30vh}.hero-stage .hairline{margin-bottom:20px!important}}
+@media(min-width:920px) and (max-height:760px){.hero-gz{height:24vh;min-height:190px}.hero-split{padding-top:12px}.hero-cta{margin-top:16px}.chips{margin-top:14px}}
 @media(min-width:920px){.hero-split{grid-template-columns:1.15fr .85fr;gap:54px}}
 .badge{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 16px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
 .badge i{width:7px;height:7px;border-radius:50%;background:var(--orange);font-style:normal}
